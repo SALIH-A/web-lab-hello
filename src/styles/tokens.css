@@ -1,0 +1,61 @@
+/* ============================================================
+   KIŞISEL PORTFÖY SAYFASI — DESIGN TOKENS
+   Modern CSS · Fluid Typography
+   ============================================================ */
+
+:root {
+  /* Ana renkler – koyu tema */
+  --clr-bg: #0a0a1a;
+  --clr-bg-alt: #0f0f2a;
+  --clr-surface: #161638;
+  --clr-surface-hover: #1c1c48;
+  --clr-border: rgba(255, 255, 255, 0.06);
+
+  /* Vurgu renkleri */
+  --clr-primary: #7c5cfc;
+  --clr-primary-light: #9b82fc;
+  --clr-primary-glow: rgba(124, 92, 252, 0.25);
+  --clr-accent: #00d4aa;
+  --clr-accent-glow: rgba(0, 212, 170, 0.2);
+
+  /* Metin renkleri */
+  --clr-text: #e8e6f0;
+  --clr-text-muted: #9a97b0;
+  --clr-text-heading: #ffffff;
+
+  /* Hata / Başarı */
+  --clr-error: #ff4d6a;
+  --clr-error-bg: rgba(255, 77, 106, 0.1);
+  --clr-success: #00d4aa;
+  --clr-success-bg: rgba(0, 212, 170, 0.1);
+
+  /* Tipografi (Fluid Typography) */
+  --ff-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --fs-xs: clamp(0.7rem, 0.65rem + 0.2vw, 0.75rem);
+  --fs-sm: clamp(0.8rem, 0.75rem + 0.25vw, 0.875rem);
+  --fs-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  --fs-md: clamp(1.125rem, 1rem + 0.6vw, 1.25rem);
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --fs-xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --fs-2xl: clamp(1.75rem, 1.5rem + 1.25vw, 2.75rem);
+  --fs-3xl: clamp(2.25rem, 1.75rem + 2vw, 3.5rem);
+
+  /* Boşluklar */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Diğer */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 50%;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 30px var(--clr-primary-glow);
+}
