@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7c5cfc;
+  --color-secondary: #9b82fc;
+  --color-accent: #00d4aa;
+  --color-bg: #0a0a1a;
+  --color-surface: #161638;
+  --color-muted: #9a97b0;
+  --color-error: #ff4d6a;
+  --color-success: #00d4aa;
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-family-mono: 'Fira Code', 'Consolas', monospace;
+}
